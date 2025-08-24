@@ -60,6 +60,10 @@ def calculate_flames(name1, name2):
 def index():
     return render_template('index.html')
 
+@app.route("/guide")
+def guide():
+    return render_template("guide.html")
+
 # Route to handle the FLAMES calculation
 @app.route('/flames', methods=['POST'])
 def play_flames():
